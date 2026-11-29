@@ -52,7 +52,8 @@ python3 suite_v2/render_charts.py
   - Issue #03: [128K Long-Context Needle-in-a-Haystack: Multi-Hop Contract Audits & Context Caching Economics](https://dev.to/wangguode/128k-long-context-needle-in-a-haystack-multi-hop-contract-audits-context-caching-economics-23hd)
   - Issue #04: [Structured Output & Function Calling Under Stress: 5 Production Failure Modes Across 201 Calls](https://dev.to/wangguode/structured-output-function-calling-under-stress-5-production-failure-modes-across-201-calls-62e)
   - Issue #05: [Multimodal Vision Models on Dirty Invoices, UI Screenshots & Architecture Diagrams: 45 Live Calls](https://dev.to/wangguode/multimodal-vision-models-on-dirty-invoices-ui-screenshots-architecture-diagrams-45-live-calls-3d7j)
-- **Chinese Series (Zhihu, 12K+ followers, Lv8)**: 《AI评测篇》([Issue #01](https://zhuanlan.zhihu.com/p/2105786958261887463) · [Issue #02](https://zhuanlan.zhihu.com/p/2106130232684107687) · [Issue #03](https://zhuanlan.zhihu.com/p/2106132039657317156) · [Issue #04](https://zhuanlan.zhihu.com/p/2106135589607170990) · [Issue #05](https://zhuanlan.zhihu.com/p/2106136384415196171))
+  - Issue #06: [When Can You Safely Replace Flagship LLM APIs with Flash Models—and Cut Inference Costs by 88%?](https://dev.to/wangguode/when-can-you-safely-replace-flagship-llm-apis-with-flash-models-and-cut-inference-costs-by-88-4416)
+- **Chinese Series (Zhihu, 12K+ followers, Lv8)**: 《AI评测篇》([Issue #01](https://zhuanlan.zhihu.com/p/2105786958261887463) · [Issue #02](https://zhuanlan.zhihu.com/p/2106130232684107687) · [Issue #03](https://zhuanlan.zhihu.com/p/2106132039657317156) · [Issue #04](https://zhuanlan.zhihu.com/p/2106135589607170990) · [Issue #05](https://zhuanlan.zhihu.com/p/2106136384415196171) · [Issue #06](https://zhuanlan.zhihu.com/p/2108498731620487175))
 
 ---
 
