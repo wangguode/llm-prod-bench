@@ -26,7 +26,7 @@ Zero LLM-as-a-judge. Zero synthetic leaderboard hype. Every benchmark is reprodu
   - 16-turn Agent context rot vs async state compaction (-91% input tokens)
   - LLM gatekeeper router vs 0ms deterministic rule routing (False-Hard trap)
 - **`p11_to_p15/`** — End-to-End Engineering Workflow & Concurrency Probes (`run_p11_to_p15.py` + `p11_to_p15_live.json` + `p11_p12_p14_glm_fair.json`, 168 live API calls):
-  - **P11**: Live SQLite 3 Text-to-SQL (1:N JOIN fan-out silent 37% error trap)
+  - **P11**: Live SQLite 3 Text-to-SQL (1:N JOIN fan-out: 35% → 22% after rounding, about 13 percentage points)
   - **P12**: AI Code Review (6 real production bugs + 2 clean functions false-positive check)
   - **P13**: Hybrid BM25 Top-3 RAG vs Full Long-Context across 30 policy docs (151x cost gap)
   - **P14**: Mixed CN/EN tech meeting Action Item extraction with verbal date overrides
@@ -57,7 +57,8 @@ python3 suite_v2/render_charts.py
   - Issue #08: [Indirect Prompt Injection Against Tool-Calling Agents: Testing 4 Flagship LLMs Under Live Attack](https://dev.to/wangguode/indirect-prompt-injection-against-tool-calling-agents-testing-4-flagship-llms-under-live-attack-3in8)
   - Issue #09: [Multi-Turn Agent Context Rot & State Compaction: Cutting Turn-16 Token Bills by 91%](https://dev.to/wangguode/multi-turn-agent-context-rot-state-compaction-cutting-turn-16-token-bills-by-91-59m4)
   - Issue #10: [Flash passed all 12 checks. Adding an LLM router dropped that to 11.](https://dev.to/wangguode/flash-passed-all-12-checks-adding-an-llm-router-dropped-that-to-11-5c05)
-- **Chinese Series (Zhihu, 12K+ followers, Lv8)**: 《AI评测篇》([Issue #01](https://zhuanlan.zhihu.com/p/2105786958261887463) · [Issue #02](https://zhuanlan.zhihu.com/p/2106130232684107687) · [Issue #03](https://zhuanlan.zhihu.com/p/2106132039657317156) · [Issue #04](https://zhuanlan.zhihu.com/p/2106135589607170990) · [Issue #05](https://zhuanlan.zhihu.com/p/2106136384415196171) · [Issue #06](https://zhuanlan.zhihu.com/p/2108498731620487175) · [Issue #07](https://zhuanlan.zhihu.com/p/2108499060420261231) · [Issue #08](https://zhuanlan.zhihu.com/p/2108499203244742184) · [Issue #09](https://zhuanlan.zhihu.com/p/2108499358383600943) · [Issue #10](https://zhuanlan.zhihu.com/p/2108499785959338824))
+  - Issue #11: [Two purchase orders, three models, one wrong answer: reproducing 22% in SQLite](https://dev.to/wangguode/two-purchase-orders-three-models-one-wrong-answer-reproducing-22-in-sqlite-f77)
+- **Chinese Series (Zhihu, 12K+ followers, Lv8)**: 《AI评测篇》([Issue #01](https://zhuanlan.zhihu.com/p/2105786958261887463) · [Issue #02](https://zhuanlan.zhihu.com/p/2106130232684107687) · [Issue #03](https://zhuanlan.zhihu.com/p/2106132039657317156) · [Issue #04](https://zhuanlan.zhihu.com/p/2106135589607170990) · [Issue #05](https://zhuanlan.zhihu.com/p/2106136384415196171) · [Issue #06](https://zhuanlan.zhihu.com/p/2108498731620487175) · [Issue #07](https://zhuanlan.zhihu.com/p/2108499060420261231) · [Issue #08](https://zhuanlan.zhihu.com/p/2108499203244742184) · [Issue #09](https://zhuanlan.zhihu.com/p/2108499358383600943) · [Issue #10](https://zhuanlan.zhihu.com/p/2108499785959338824) · [Issue #11](https://zhuanlan.zhihu.com/p/2108513709152903515))
 
 ---
 
